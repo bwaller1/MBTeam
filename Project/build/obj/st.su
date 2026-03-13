@@ -1,0 +1,5 @@
+st.c:60:6:stInit	16	static
+st.c:77:6:stStartAlarm	24	static
+st.c:91:6:stStopAlarm	16	static
+st.c:105:6:stSetAlarm	24	static
+st.c:121:11:stGetAlarm	16	static

@@ -1,0 +1,9 @@
+i2c_lld.c:332:13:i2c_lld_serve_tx_end_irq	24	static
+i2c_lld.c:305:13:i2c_lld_serve_rx_end_irq	32	static
+i2c_lld.c:406:1:VectorBC	32	static
+i2c_lld.c:418:1:VectorC0	32	static
+i2c_lld.c:503:6:i2c_lld_init	24	static
+i2c_lld.c:537:6:i2c_lld_start	40	static
+i2c_lld.c:655:6:i2c_lld_stop	24	static
+i2c_lld.c:714:7:i2c_lld_master_receive_timeout	56	static
+i2c_lld.c:793:7:i2c_lld_master_transmit_timeout	56	static

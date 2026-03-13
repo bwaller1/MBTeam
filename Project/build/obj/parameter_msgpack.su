@@ -1,0 +1,10 @@
+parameter_msgpack.c:371:13:err_ignore_cb	16	static
+parameter_msgpack.c:7:12:discard_msgpack_element.isra.0	24	static
+parameter_msgpack.c:38:13:get_float	48	static
+parameter_msgpack.c:68:12:get_vector	80	static
+parameter_msgpack.c:298:12:read_namespace	88	static
+parameter_msgpack.c:409:13:parameter_msgpack_write_subtree.isra.6	56	static
+parameter_msgpack.c:379:5:parameter_msgpack_read_cmp	40	static
+parameter_msgpack.c:396:5:parameter_msgpack_read	56	static
+parameter_msgpack.c:489:6:parameter_msgpack_write_cmp	40	static
+parameter_msgpack.c:500:6:parameter_msgpack_write	56	static

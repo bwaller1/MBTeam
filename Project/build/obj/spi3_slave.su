@@ -1,0 +1,15 @@
+spi3_slave.c:62:6:spi3SlaveInit	16	static
+spi3_slave.c:74:6:spi3SlaveObjectInit	16	static
+spi3_slave.c:97:6:spi3SlaveStart	24	static
+spi3_slave.c:119:6:spi3SlaveStop	24	static
+spi3_slave.c:144:6:spi3SlaveStartIgnore	24	static
+spi3_slave.c:171:6:spi3SlaveStartExchange	32	static
+spi3_slave.c:198:6:spi3SlaveStartSend	32	static
+spi3_slave.c:223:6:spi3SlaveStartReceive	32	static
+spi3_slave.c:248:6:spi3SlaveIgnore	24	static
+spi3_slave.c:278:6:spi3SlaveExchange	32	static
+spi3_slave.c:308:6:spi3SlaveSend	32	static
+spi3_slave.c:336:6:spi3SlaveReceive	32	static
+spi3_slave.c:361:6:spi3SlaveAcquireBus	24	static
+spi3_slave.c:377:6:spi3SlaveReleaseBus	24	static
+spi3_slave.c:393:6:spi3SlaveStopExchange	24	static

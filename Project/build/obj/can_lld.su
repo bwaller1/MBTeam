@@ -1,0 +1,15 @@
+can_lld.c:75:13:can_lld_set_filters	32	static
+can_lld.c:292:1:Vector8C	24	static
+can_lld.c:306:1:Vector90	24	static
+can_lld.c:320:1:Vector94	24	static
+can_lld.c:334:1:Vector98	24	static
+can_lld.c:445:6:can_lld_init	24	static
+can_lld.c:473:6:can_lld_start	24	static
+can_lld.c:527:6:can_lld_stop	16	static
+can_lld.c:581:6:can_lld_is_tx_empty	16	static
+can_lld.c:606:6:can_lld_transmit	24	static
+can_lld.c:654:6:can_lld_is_rx_nonempty	16	static
+can_lld.c:678:6:can_lld_receive	24	static
+can_lld.c:749:6:can_lld_sleep	16	static
+can_lld.c:761:6:can_lld_wakeup	16	static
+can_lld.c:779:6:canSTM32SetFilters	32	static

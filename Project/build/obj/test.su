@@ -1,0 +1,16 @@
+test.c:264:13:tmr	16	static
+test.c:303:13:print_line	24	static
+test.c:94:6:test_printn	48	static
+test.c:113:6:test_print	24	static
+test.c:124:6:test_println	24	static
+test.c:150:6:test_emit_token	24	static
+test.c:160:6:_test_fail	24	static
+test.c:168:6:_test_assert	24	static
+test.c:175:6:_test_assert_sequence	32	static
+test.c:187:6:_test_assert_time_window	40	static
+test.c:199:6:test_terminate_threads	24	static
+test.c:210:6:test_wait_threads	32	static
+test.c:227:6:test_cpu_pulse	24	static
+test.c:248:11:test_wait_tick	24	static
+test.c:275:6:test_start_timer	24	static
+test.c:316:6:TestThread	64	static

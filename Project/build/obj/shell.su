@@ -1,0 +1,10 @@
+chprintf.h:69:19:chprintf	20	static
+shell.c:99:13:cmd_systime	32	static
+shell.c:67:13:cmd_info	32	static
+shell.c:37:14:_strtok.constprop	24	static
+shell.c:197:6:shellInit	16	static
+shell.c:211:6:shellExit	24	static
+shell.c:233:11:shellCreate	24	static
+shell.c:250:11:shellCreateStatic	32	static
+shell.c:268:6:shellGetLine	32	static
+shell.c:136:8:shell_thread	144	static

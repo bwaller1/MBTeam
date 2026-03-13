@@ -1,0 +1,11 @@
+messagebus.c:16:6:messagebus_init	16	static
+messagebus.c:23:6:messagebus_topic_init	40	static
+messagebus.c:33:6:messagebus_advertise_topic	32	static
+messagebus.c:50:21:messagebus_find_topic	32	static
+messagebus.c:63:21:messagebus_find_topic_blocking	32	static
+messagebus.c:82:6:messagebus_topic_publish	32	static
+messagebus.c:107:6:messagebus_topic_read	32	static
+messagebus.c:122:6:messagebus_topic_wait	32	static
+messagebus.c:132:6:messagebus_watchgroup_init	16	static
+messagebus.c:139:6:messagebus_watchgroup_watch	32	static
+messagebus.c:157:21:messagebus_watchgroup_wait	24	static

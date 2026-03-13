@@ -1,0 +1,2 @@
+malloc_lock.c:10:6:__malloc_lock	16	static
+malloc_lock.c:16:6:__malloc_unlock	16	static

@@ -1,0 +1,5 @@
+chheap.c:91:6:_heap_init	16	static
+chheap.c:114:6:chHeapObjectInit	32	static
+chheap.c:147:7:chHeapAlloc	32	static
+chheap.c:213:6:chHeapFree	40	static
+chheap.c:267:8:chHeapStatus	32	static

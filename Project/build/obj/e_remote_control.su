@@ -1,0 +1,4 @@
+e_remote_control.c:59:6:e_init_remote_control	16	static
+e_remote_control.c:69:15:e_get_check	16	static
+e_remote_control.c:76:15:e_get_address	16	static
+e_remote_control.c:83:15:e_get_data	16	static

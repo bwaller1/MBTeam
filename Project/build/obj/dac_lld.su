@@ -1,0 +1,7 @@
+dac_lld.c:189:6:dac_lld_init	24	static
+dac_lld.c:277:6:dac_lld_stop	24	static
+dac_lld.c:312:6:dac_lld_put_channel	24	static
+dac_lld.c:219:6:dac_lld_start	24	static
+dac_lld.c:372:6:dac_lld_start_conversion	32	static
+dac_lld.c:473:6:dac_lld_stop_conversion	24	static
+dac_lld.c:158:13:dac_lld_serve_tx_interrupt	24	static

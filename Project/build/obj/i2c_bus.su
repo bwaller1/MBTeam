@@ -1,0 +1,9 @@
+i2c_bus.c:9:6:i2c_start.part.0	24	static
+i2c_bus.c:9:6:i2c_start	16	static
+i2c_bus.c:40:6:i2c_stop	16	static
+i2c_bus.c:44:6:i2c_update_last_error	16	static
+i2c_bus.c:48:12:get_last_i2c_error	16	static
+i2c_bus.c:52:8:read_reg	56	static
+i2c_bus.c:78:8:write_reg	56	static
+i2c_bus.c:101:8:read_reg_multi	64	static
+i2c_bus.c:121:8:write_reg_multi	56	dynamic

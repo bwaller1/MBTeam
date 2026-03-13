@@ -1,0 +1,12 @@
+e_common.c:7:5:e_poxxxx_config_cam	48	static
+e_common.c:69:6:e_poxxxx_set_mirror	16	static
+e_common.c:74:6:e_poxxxx_write_cam_registers	16	static
+e_common.c:81:5:e_poxxxx_init_cam	16	static
+e_common.c:90:5:e_poxxxx_get_orientation	16	static
+e_common.c:98:6:e_poxxxx_set_awb_ae	24	static
+e_common.c:110:6:e_poxxxx_set_rgb_gain	16	static
+e_common.c:119:6:e_poxxxx_set_exposure	16	static
+e_common.c:123:14:getCameraVersion	16	static
+e_common.c:131:6:e_poxxxx_launch_capture	16	static
+e_common.c:141:5:e_poxxxx_is_img_ready	16	static
+e_common.c:148:6:e_poxxxx_wait_img_ready	16	static

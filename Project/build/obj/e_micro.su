@@ -1,0 +1,6 @@
+chprintf.h:69:19:chprintf.constprop	20	static
+e_micro.c:13:5:e_get_micro	16	static
+e_micro.c:19:5:e_get_micro_average	24	static
+e_micro.c:35:5:e_get_micro_volume	16	static
+e_micro.c:41:6:e_get_micro_last_values	32	static
+e_micro.c:55:6:e_test_micro	48	static

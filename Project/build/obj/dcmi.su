@@ -1,0 +1,8 @@
+dcmi.c:62:6:dcmiInit	16	static
+dcmi.c:73:6:dcmiObjectInit	16	static
+dcmi.c:99:6:dcmiPrepare	40	static
+dcmi.c:119:6:dcmiUnprepare	24	static
+dcmi.c:136:6:dcmiStartOneShot	24	static
+dcmi.c:152:6:dcmiStartStream	24	static
+dcmi.c:172:7:dcmiStopStream	24	static
+dcmi.c:186:6:dcmiRelease	24	static

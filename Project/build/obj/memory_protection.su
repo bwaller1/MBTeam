@@ -1,0 +1,5 @@
+memory_protection.c:34:6:mpu_enable	16	static
+memory_protection.c:39:6:mpu_disable	16	static
+memory_protection.c:44:6:mpu_configure_region	40	static
+memory_protection.c:78:6:mpu_init	32	static
+memory_protection.c:101:6:MemManage_Handler	136	static

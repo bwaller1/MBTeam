@@ -1,0 +1,16 @@
+spi.c:56:6:spiInit	16	static
+spi.c:68:6:spiObjectInit	16	static
+spi.c:91:6:spiStart	24	static
+spi.c:113:6:spiStop	24	static
+spi.c:132:6:spiSelect	24	static
+spi.c:150:6:spiUnselect	24	static
+spi.c:173:6:spiStartIgnore	24	static
+spi.c:200:6:spiStartExchange	32	static
+spi.c:227:6:spiStartSend	32	static
+spi.c:252:6:spiStartReceive	32	static
+spi.c:277:6:spiIgnore	24	static
+spi.c:307:6:spiExchange	32	static
+spi.c:337:6:spiSend	32	static
+spi.c:365:6:spiReceive	32	static
+spi.c:390:6:spiAcquireBus	24	static
+spi.c:406:6:spiReleaseBus	24	static

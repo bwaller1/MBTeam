@@ -1,0 +1,2 @@
+testmsg.c:66:13:msg1_execute	32	static
+testmsg.c:59:8:thread	24	static

@@ -1,0 +1,8 @@
+vl53l0x_i2c_platform.c:8:9:VL53L0X_write_multi	88	static
+vl53l0x_i2c_platform.c:38:9:VL53L0X_read_multi	56	static
+vl53l0x_i2c_platform.c:60:9:VL53L0X_write_byte	24	static
+vl53l0x_i2c_platform.c:64:9:VL53L0X_write_word	16	static
+vl53l0x_i2c_platform.c:71:9:VL53L0X_write_dword	24	static
+vl53l0x_i2c_platform.c:82:9:VL53L0X_read_byte	16	static
+vl53l0x_i2c_platform.c:86:9:VL53L0X_read_word	24	static
+vl53l0x_i2c_platform.c:99:9:VL53L0X_read_dword	24	static

@@ -1,0 +1,2 @@
+st_lld.c:154:1:SysTick_Handler	16	static
+st_lld.c:201:6:st_lld_init	16	static

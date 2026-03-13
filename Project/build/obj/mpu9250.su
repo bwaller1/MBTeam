@@ -1,0 +1,7 @@
+mpu9250.c:19:6:mpu9250_change_addr	16	static
+mpu9250.c:36:8:mpu9250_read_id	24	static
+mpu9250.c:64:8:mpu9250_setup	32	static
+mpu9250.c:134:8:mpu9250_magnetometer_setup	24	static
+mpu9250.c:219:8:mpu9250_magnetometer_read_sens_adj	24	static
+mpu9250.c:236:6:mpu9250_ping	16	static
+mpu9250.c:242:8:mpu9250_read	72	static

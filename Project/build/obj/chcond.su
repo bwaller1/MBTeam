@@ -1,0 +1,9 @@
+chcond.c:75:6:chCondObjectInit	24	static
+chcond.c:89:6:chCondSignal	24	static
+chcond.c:111:6:chCondSignalI	24	static
+chcond.c:149:6:chCondBroadcastI	24	static
+chcond.c:130:6:chCondBroadcast	24	static
+chcond.c:205:7:chCondWaitS	32	static
+chcond.c:179:7:chCondWait	24	static
+chcond.c:296:7:chCondWaitTimeoutS	32	static
+chcond.c:258:7:chCondWaitTimeout	24	static

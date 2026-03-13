@@ -1,0 +1,10 @@
+chqueues.c:87:6:chIQObjectInit	24	static
+chqueues.c:111:6:chIQResetI	24	static
+chqueues.c:134:7:chIQPutI	24	static
+chqueues.c:173:7:chIQGetTimeout	32	static
+chqueues.c:223:8:chIQReadTimeout	56	static
+chqueues.c:275:6:chOQObjectInit	24	static
+chqueues.c:299:6:chOQResetI	24	static
+chqueues.c:331:7:chOQPutTimeout	32	static
+chqueues.c:366:7:chOQGetI	24	static
+chqueues.c:410:8:chOQWriteTimeout	56	static

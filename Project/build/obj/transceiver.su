@@ -1,0 +1,3 @@
+chprintf.h:69:19:chprintf.constprop	20	static
+transceiver.c:15:8:transceiver_thd	80	static
+transceiver.c:81:6:startTransceiver	24	static

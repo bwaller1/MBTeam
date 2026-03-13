@@ -1,0 +1,12 @@
+testevt.c:82:13:h3	16	static
+testevt.c:81:13:h2	16	static
+testevt.c:80:13:h1	16	static
+testevt.c:85:13:evt1_execute	64	static
+testevt.c:75:13:evt1_setup	16	static
+testevt.c:128:13:evt2_setup	16	static
+testevt.c:247:13:evt3_setup	16	static
+testevt.c:139:8:thread2	16	static
+testevt.c:133:8:thread1	24	static
+chsys.h:358:20:chSysUnlock	16	static
+testevt.c:252:13:evt3_execute	16	static
+testevt.c:147:13:evt2_execute	96	static

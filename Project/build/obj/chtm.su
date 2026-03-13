@@ -1,0 +1,5 @@
+chtm.c:99:6:chTMObjectInit	24	static
+chtm.c:116:15:chTMStartMeasurementX	16	static
+chtm.c:129:15:chTMStopMeasurementX	32	static
+chtm.c:79:6:_tm_init	48	static
+chtm.c:146:15:chTMChainMeasurementToX	32	static

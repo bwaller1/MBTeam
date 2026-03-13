@@ -1,0 +1,8 @@
+audio_thread.c:68:13:error_cb	16	static
+audio_thread.c:107:6:dac_play	24	static
+audio_thread.c:119:6:dac_play_buffer	32	static
+audio_thread.c:131:6:dac_change_bufferI	32	static
+audio_thread.c:140:6:dac_stopI	16	static
+audio_thread.c:147:6:dac_stop	16	static
+audio_thread.c:81:6:dac_start	24	static
+audio_thread.c:154:6:dac_power_speaker	16	static

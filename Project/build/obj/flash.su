@@ -1,0 +1,6 @@
+flash.c:27:9:flash_addr_to_sector	16	static
+flash.c:46:6:flash_lock	16	static
+flash.c:51:6:flash_unlock	24	static
+flash.c:84:6:flash_write	32	static
+flash.c:112:6:flash_sector_erase_number	16	static
+flash.c:105:6:flash_sector_erase	16	static

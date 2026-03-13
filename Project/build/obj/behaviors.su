@@ -1,0 +1,7 @@
+behaviors.c:43:8:behaviors_thd	64	static
+behaviors.c:22:6:enable_obstacle_avoidance	16	static
+behaviors.c:26:6:disable_obstacle_avoidance	16	static
+behaviors.c:30:9:obstacle_avoidance_enabled	16	static
+behaviors.c:34:6:obstacle_avoidance_set_speed_left	16	static
+behaviors.c:38:6:obstacle_avoidance_set_speed_right	16	static
+behaviors.c:107:6:behaviors_start	32	static

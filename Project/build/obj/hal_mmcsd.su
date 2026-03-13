@@ -1,0 +1,8 @@
+hal_mmcsd.c:61:10:_mmcsd_get_slice	32	static
+hal_mmcsd.c:93:10:_mmcsd_get_capacity	32	static
+hal_mmcsd.c:125:10:_mmcsd_get_capacity_ext	32	static
+hal_mmcsd.c:143:6:_mmcsd_unpack_sdc_cid	24	static
+hal_mmcsd.c:174:6:_mmcsd_unpack_mmc_cid	24	static
+hal_mmcsd.c:206:6:_mmcsd_unpack_csd_mmc	24	static
+hal_mmcsd.c:254:6:_mmcsd_unpack_csd_v10	24	static
+hal_mmcsd.c:296:6:_mmcsd_unpack_csd_v20	24	static

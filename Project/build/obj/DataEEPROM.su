@@ -1,0 +1,3 @@
+DataEEPROM.c:5:5:ReadEE	24	static
+DataEEPROM.c:26:5:EraseEE	16	static
+DataEEPROM.c:33:5:WriteEE	16	static

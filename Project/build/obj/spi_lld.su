@@ -1,0 +1,12 @@
+spi_lld.c:158:13:spi_lld_serve_tx_interrupt	16	static
+spi_lld.c:132:13:spi_lld_serve_rx_interrupt	24	static
+spi_lld.c:185:6:spi_lld_init	24	static
+spi_lld.c:305:6:spi_lld_start	24	static
+spi_lld.c:441:6:spi_lld_stop	24	static
+spi_lld.c:486:6:spi_lld_select	16	static
+spi_lld.c:499:6:spi_lld_unselect	16	static
+spi_lld.c:515:6:spi_lld_ignore	24	static
+spi_lld.c:544:6:spi_lld_exchange	24	static
+spi_lld.c:572:6:spi_lld_send	24	static
+spi_lld.c:599:6:spi_lld_receive	24	static
+spi_lld.c:625:10:spi_lld_polled_exchange	16	static

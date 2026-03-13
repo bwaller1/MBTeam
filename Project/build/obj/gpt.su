@@ -1,0 +1,12 @@
+gpt.c:56:6:gptInit	16	static
+gpt.c:68:6:gptObjectInit	16	static
+gpt.c:82:6:gptStart	24	static
+gpt.c:102:6:gptStop	24	static
+gpt.c:125:6:gptChangeInterval	24	static
+gpt.c:159:6:gptStartContinuousI	24	static
+gpt.c:144:6:gptStartContinuous	24	static
+gpt.c:193:6:gptStartOneShotI	24	static
+gpt.c:178:6:gptStartOneShot	24	static
+gpt.c:226:6:gptStopTimerI	24	static
+gpt.c:212:6:gptStopTimer	24	static
+gpt.c:250:6:gptPolledDelay	24	static

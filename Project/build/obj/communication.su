@@ -1,0 +1,8 @@
+communication.c:66:13:_stream_values_sndfn	24	static
+communication.c:182:5:ping_cb	128	static
+communication.c:251:6:datagram_dispatcher_cb	64	static
+communication.c:286:8:comm_rx	80	static
+communication.c:213:5:set_led_cb	32	static
+communication.c:229:5:set_rgb_led_cb	32	static
+communication.c:138:8:comm_tx_stream	184	static
+communication.c:315:6:communication_start	32	static

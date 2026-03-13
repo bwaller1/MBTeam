@@ -1,0 +1,6 @@
+Icm20948Augmented.c:47:5:inv_icm20948_augmented_init	16	static
+Icm20948Augmented.c:65:5:inv_icm20948_augmented_sensors_get_gravity	56	static
+Icm20948Augmented.c:88:5:inv_icm20948_augmented_sensors_get_linearacceleration	24	static
+Icm20948Augmented.c:102:5:inv_icm20948_augmented_sensors_get_orientation	72	static
+Icm20948Augmented.c:143:16:inv_icm20948_augmented_sensors_set_odr	24	static
+Icm20948Augmented.c:195:6:inv_icm20948_augmented_sensors_update_odr	32	static

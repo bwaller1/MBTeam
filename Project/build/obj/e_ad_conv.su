@@ -1,0 +1,5 @@
+e_ad_conv.c:10:6:e_init_ad_scan	16	static
+e_ad_conv.c:19:15:e_ad_is_acquisition_completed	16	static
+e_ad_conv.c:24:15:e_ad_is_array_filled	16	static
+e_ad_conv.c:29:6:e_ad_scan_on	16	static
+e_ad_conv.c:34:6:e_ad_scan_off	16	static

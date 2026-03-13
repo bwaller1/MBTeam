@@ -1,0 +1,14 @@
+pwm_lld.c:111:13:pwm_lld_serve_interrupt	24	static
+pwm_lld.c:208:1:VectorB0	16	static
+pwm_lld.c:227:1:VectorB4	16	static
+pwm_lld.c:246:1:VectorB8	16	static
+pwm_lld.c:265:1:Vector108	16	static
+pwm_lld.c:364:6:pwm_lld_init	32	static
+pwm_lld.c:425:6:pwm_lld_start	24	static
+pwm_lld.c:630:6:pwm_lld_stop	16	static
+pwm_lld.c:701:6:pwm_lld_enable_channel	16	static
+pwm_lld.c:728:6:pwm_lld_disable_channel	16	static
+pwm_lld.c:752:6:pwm_lld_enable_periodic_notification	16	static
+pwm_lld.c:772:6:pwm_lld_disable_periodic_notification	16	static
+pwm_lld.c:788:6:pwm_lld_enable_channel_notification	24	static
+pwm_lld.c:816:6:pwm_lld_disable_channel_notification	16	static

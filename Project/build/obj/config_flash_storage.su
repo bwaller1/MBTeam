@@ -1,0 +1,10 @@
+config_flash_storage.c:34:13:err_mark_false	16	static
+config_flash_storage.c:15:15:cmp_flash_writer	32	static
+config_flash_storage.c:27:6:config_erase	24	static
+config_flash_storage.c:119:6:config_block_is_valid	24	static
+config_flash_storage.c:95:6:config_load	40	static
+config_flash_storage.c:150:6:config_write_block_header	32	static
+config_flash_storage.c:43:6:config_save	72	static
+config_flash_storage.c:169:10:config_block_get_length	16	static
+config_flash_storage.c:176:7:config_block_find_last_used	24	static
+config_flash_storage.c:190:7:config_block_find_first_free	24	static

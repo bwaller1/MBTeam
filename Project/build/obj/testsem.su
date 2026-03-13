@@ -1,0 +1,11 @@
+testsem.c:207:8:thread3	16	static
+testsem.c:77:8:thread1	24	static
+testsem.c:72:13:sem1_setup	16	static
+testsem.c:128:13:sem2_setup	16	static
+testsem.c:202:13:sem3_setup	16	static
+testsem.c:143:13:sem2_execute	40	static
+testsem.c:214:13:sem3_execute	32	static
+testsem.c:241:8:thread4	24	static
+testsem.c:133:8:thread2	16	static
+testsem.c:83:13:sem1_execute	48	static
+testsem.c:246:13:sem4_execute	40	static

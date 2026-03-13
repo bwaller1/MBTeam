@@ -1,0 +1,6 @@
+chmempools.c:75:6:chPoolObjectInit	32	static
+chmempools.c:120:7:chPoolAllocI	24	static
+chmempools.c:149:7:chPoolAlloc	24	static
+chmempools.c:171:6:chPoolFreeI	24	static
+chmempools.c:193:6:chPoolFree	24	static
+chmempools.c:97:6:chPoolLoadArray	32	static

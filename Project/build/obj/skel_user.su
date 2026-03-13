@@ -1,0 +1,12 @@
+skel_user.c:133:6:AsebaNative__system_reboot	8	static
+skel_user.c:241:6:clear_all_leds	16	static
+skel_user.c:196:6:AsebaNative_settings_save	24	static
+skel_user.c:223:6:AsebaNative_settings_erase	16	static
+skel_user.c:172:13:AsebaNative__system_settings_write	32	static
+skel_user.c:150:13:AsebaNative__system_settings_read	32	static
+skel_user.c:56:6:aseba_variables_init	40	static
+skel_user.c:78:6:aseba_read_variables_from_system	16	static
+skel_user.c:92:6:imu_cb	32	static
+skel_user.c:105:6:leds_cb	24	static
+skel_user.c:83:6:aseba_write_variables_to_system	16	static
+skel_user.c:117:6:button_cb	16	static

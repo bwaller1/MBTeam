@@ -1,0 +1,3 @@
+pal.c:65:14:palReadBus	24	static
+pal.c:90:6:palWriteBus	24	static
+pal.c:113:6:palSetBusMode	32	static

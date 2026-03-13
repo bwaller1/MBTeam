@@ -1,0 +1,4 @@
+port.c:4:6:messagebus_lock_acquire	16	static
+port.c:10:6:messagebus_lock_release	16	static
+port.c:16:6:messagebus_condvar_broadcast	16	static
+port.c:22:6:messagebus_condvar_wait	16	static

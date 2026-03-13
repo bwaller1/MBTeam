@@ -1,0 +1,9 @@
+spi_comm.c:25:8:spi_thread	56	static
+spi_comm.c:197:6:spi_comm_start	24	static
+spi_comm.c:211:6:spi_image_transfer_enable	16	static
+spi_comm.c:215:6:spi_image_transfer_disable	16	static
+spi_comm.c:219:6:spi_rgb_setting_enable	16	static
+spi_comm.c:223:6:spi_rgb_setting_disable	16	static
+spi_comm.c:227:9:spi_rgb_setting_is_enabled	16	static
+spi_comm.c:231:6:spi_comm_suspend	24	static
+spi_comm.c:240:6:spi_comm_resume	24	static

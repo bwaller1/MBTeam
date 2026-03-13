@@ -1,0 +1,3 @@
+usbcfg.c:195:29:get_descriptor	16	static
+usbcfg.c:268:13:usb_event	24	static
+usbcfg.c:326:6:usb_start	24	static

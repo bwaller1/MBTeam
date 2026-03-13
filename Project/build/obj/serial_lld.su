@@ -1,0 +1,5 @@
+serial_lld.c:224:13:notify3	16	static
+serial_lld.c:306:1:VectorDC	40	static
+serial_lld.c:382:6:sd_lld_init	24	static
+serial_lld.c:425:6:sd_lld_start	24	static
+serial_lld.c:480:6:sd_lld_stop	16	static

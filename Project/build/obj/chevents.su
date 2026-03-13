@@ -1,0 +1,17 @@
+chevents.c:103:6:chEvtRegisterMaskWithFlags	40	static
+chevents.c:133:6:chEvtUnregister	24	static
+chevents.c:162:13:chEvtGetAndClearEvents	24	static
+chevents.c:182:13:chEvtAddEvents	24	static
+chevents.c:241:14:chEvtGetAndClearFlags	24	static
+chevents.c:282:6:chEvtSignalI	24	static
+chevents.c:209:6:chEvtBroadcastFlagsI	32	static
+chevents.c:260:6:chEvtSignal	24	static
+chevents.c:311:6:chEvtBroadcastFlags	24	static
+chevents.c:330:14:chEvtGetAndClearFlagsI	16	static
+chevents.c:348:6:chEvtDispatch	40	static
+chevents.c:383:13:chEvtWaitOne	32	static
+chevents.c:413:13:chEvtWaitAny	32	static
+chevents.c:441:13:chEvtWaitAll	32	static
+chevents.c:479:13:chEvtWaitOneTimeout	40	static
+chevents.c:522:13:chEvtWaitAnyTimeout	40	static
+chevents.c:563:13:chEvtWaitAllTimeout	32	static

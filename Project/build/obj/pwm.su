@@ -1,0 +1,11 @@
+pwm.c:56:6:pwmInit	16	static
+pwm.c:68:6:pwmObjectInit	16	static
+pwm.c:89:6:pwmStart	24	static
+pwm.c:111:6:pwmStop	24	static
+pwm.c:139:6:pwmChangePeriod	24	static
+pwm.c:163:6:pwmEnableChannel	32	static
+pwm.c:192:6:pwmDisableChannel	24	static
+pwm.c:214:6:pwmEnablePeriodicNotification	24	static
+pwm.c:237:6:pwmDisablePeriodicNotification	24	static
+pwm.c:262:6:pwmEnableChannelNotification	24	static
+pwm.c:290:6:pwmDisableChannelNotification	24	static

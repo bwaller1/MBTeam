@@ -1,0 +1,12 @@
+chmboxes.c:86:6:chMBObjectInit	32	static
+chmboxes.c:124:6:chMBResetI	24	static
+chmboxes.c:107:6:chMBReset	24	static
+chmboxes.c:183:7:chMBPostS	32	static
+chmboxes.c:154:7:chMBPost	32	static
+chmboxes.c:216:7:chMBPostI	24	static
+chmboxes.c:283:7:chMBPostAheadS	32	static
+chmboxes.c:254:7:chMBPostAhead	32	static
+chmboxes.c:316:7:chMBPostAheadI	24	static
+chmboxes.c:382:7:chMBFetchS	32	static
+chmboxes.c:353:7:chMBFetch	32	static
+chmboxes.c:415:7:chMBFetchI	24	static

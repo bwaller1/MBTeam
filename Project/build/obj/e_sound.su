@@ -1,0 +1,3 @@
+e_sound.c:33:6:e_init_sound	16	static
+e_sound.c:43:6:e_play_sound	16	static
+e_sound.c:69:6:e_close_sound	16	static

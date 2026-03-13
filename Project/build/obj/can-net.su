@@ -1,0 +1,12 @@
+can-net.c:112:13:AsebaCanSendQueueToPhysicalLayer	32	static
+can-net.c:97:13:AsebaCanSendQueueInsert	32	static
+can-net.c:69:8:AsebaCanGetMinMultipleOfHeight	16	static
+can-net.c:189:6:AsebaCanInit	32	static
+can-net.c:216:8:AsebaCanSendSpecificSource	40	static
+can-net.c:211:8:AsebaCanSend	16	static
+can-net.c:254:8:AsebaCanRecvBufferEmpty	16	static
+can-net.c:259:6:AsebaCanFrameSent	16	static
+can-net.c:266:6:AsebaCanFlushQueue	24	static
+can-net.c:272:8:AsebaCanRecv	72	static
+can-net.c:350:6:AsebaCanFrameReceived	32	static
+can-net.c:414:6:AsebaCanRecvFreeQueue	16	static

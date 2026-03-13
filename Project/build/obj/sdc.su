@@ -1,0 +1,13 @@
+sdc.c:922:6:sdcGetInfo	24	static
+sdc.c:618:6:sdcConnect	120	dynamic,bounded
+sdc.c:800:6:sdcRead	32	static
+sdc.c:837:6:sdcWrite	32	static
+sdc.c:891:6:sdcSync	24	static
+sdc.c:502:6:_sdc_wait_for_transfer_state	24	static
+sdc.c:757:6:sdcDisconnect	24	static
+sdc.c:541:6:sdcInit	16	static
+sdc.c:553:6:sdcObjectInit	16	static
+sdc.c:572:6:sdcStart	24	static
+sdc.c:592:6:sdcStop	24	static
+sdc.c:867:12:sdcGetAndClearErrors	24	static
+sdc.c:949:6:sdcErase	32	static

@@ -1,0 +1,9 @@
+chsys.c:65:13:_idle_thread	8	static
+chsys.c:93:6:chSysInit	40	static
+chsys.c:166:6:chSysHalt	16	static
+chsys.c:206:6:chSysIntegrityCheckI	24	static
+chsys.c:307:6:chSysTimerHandlerI	40	static
+chsys.c:340:10:chSysGetStatusAndLockX	24	static
+chsys.c:363:6:chSysRestoreStatusX	24	static
+chsys.c:395:6:chSysIsCounterWithinX	16	static
+chsys.c:411:6:chSysPolledDelayX	16	static

@@ -1,0 +1,8 @@
+testdyn.c:82:13:dyn1_execute	48	static
+testdyn.c:71:8:thread	16	static
+testdyn.c:77:13:dyn1_setup	16	static
+testdyn.c:204:13:dyn3_setup	16	static
+testdyn.c:143:13:dyn2_execute	32	static
+testdyn.c:138:13:dyn2_setup	16	static
+testdyn.c:192:13:regfind	24	static
+testdyn.c:209:13:dyn3_execute	32	static

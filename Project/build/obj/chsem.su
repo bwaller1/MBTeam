@@ -1,0 +1,11 @@
+chsem.c:97:6:chSemObjectInit	24	static
+chsem.c:147:6:chSemResetI	32	static
+chsem.c:120:6:chSemReset	24	static
+chsem.c:197:7:chSemWaitS	24	static
+chsem.c:175:7:chSemWait	24	static
+chsem.c:264:7:chSemWaitTimeoutS	24	static
+chsem.c:235:7:chSemWaitTimeout	24	static
+chsem.c:294:6:chSemSignal	24	static
+chsem.c:319:6:chSemSignalI	24	static
+chsem.c:349:6:chSemAddCounterI	32	static
+chsem.c:378:7:chSemSignalWait	32	static

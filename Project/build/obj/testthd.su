@@ -1,0 +1,5 @@
+testthd.c:65:13:thd1_execute	40	static
+testthd.c:60:8:thread	16	static
+testthd.c:93:13:thd2_execute	40	static
+testthd.c:188:13:thd4_execute	24	static
+testthd.c:125:13:thd3_execute	32	static

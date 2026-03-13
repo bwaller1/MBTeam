@@ -1,0 +1,4 @@
+nvic.c:57:6:nvicEnableVector	24	static
+nvic.c:69:6:nvicDisableVector	24	static
+nvic.c:81:6:nvicSetSystemHandlerPriority	24	static
+nvic.c:93:6:nvicClearPending	16	static

@@ -1,0 +1,9 @@
+DataConverter.c:26:11:inv_dc_int32_to_little8	24	static
+DataConverter.c:36:11:inv_dc_int16_to_little8	16	static
+DataConverter.c:44:11:inv_dc_int32_to_big8	24	static
+DataConverter.c:54:11:inv_dc_int16_to_big8	16	static
+DataConverter.c:62:9:inv_dc_little8_to_int32	16	static
+DataConverter.c:74:9:inv_dc_big16_to_int16	16	static
+DataConverter.c:85:9:inv_dc_le_to_int16	16	static
+DataConverter.c:95:6:inv_dc_sfix32_to_float	24	static
+DataConverter.c:104:6:inv_dc_float_to_sfix32	24	static

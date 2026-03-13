@@ -1,0 +1,4 @@
+board.c:75:6:__early_init	16	static
+board.c:84:6:sdc_lld_is_card_inserted	16	static
+board.c:93:6:sdc_lld_is_write_protected	16	static
+board.c:127:6:boardInit	16	static

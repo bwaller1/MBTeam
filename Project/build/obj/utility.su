@@ -1,0 +1,8 @@
+utility.c:12:6:wait	16	static
+utility.c:17:5:getselector	16	static
+utility.c:21:14:getBatteryValueRaw	16	static
+utility.c:25:7:getBatteryValueVoltage	16	static
+utility.c:29:14:getBatteryValuePercentage	16	static
+utility.c:33:6:resetTime	16	static
+utility.c:38:7:getDiffTimeMs	16	static
+utility.c:42:7:getDiffTimeMsAndReset	16	static

@@ -1,0 +1,11 @@
+adc_lld.c:170:6:adc_lld_init	32	static
+adc_lld.c:223:6:adc_lld_start	24	static
+adc_lld.c:286:6:adc_lld_stop	24	static
+adc_lld.c:318:6:adc_lld_start_conversion	24	static
+adc_lld.c:373:6:adc_lld_stop_conversion	24	static
+adc_lld.c:110:1:Vector88	24	static
+adc_lld.c:75:13:adc_lld_serve_rx_interrupt	32	static
+adc_lld.c:387:6:adcSTM32EnableTSVREFE	16	static
+adc_lld.c:398:6:adcSTM32DisableTSVREFE	16	static
+adc_lld.c:409:6:adcSTM32EnableVBATE	16	static
+adc_lld.c:420:6:adcSTM32DisableVBATE	16	static

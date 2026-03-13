@@ -1,0 +1,6 @@
+mp45dt02_processing.c:343:6:mp45dt02SPICb	24	static
+mp45dt02_processing.c:333:13:mp45dt02I2SCb	24	static
+mp45dt02_processing.c:215:8:DataProcessing	56	static
+mp45dt02_processing.c:372:6:mp45dt02Init	56	static
+mp45dt02_processing.c:429:6:mp45dt02Shutdown	24	static
+mp45dt02_processing.c:443:10:mp45dt02BufferPtr	16	static

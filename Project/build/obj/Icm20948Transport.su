@@ -1,0 +1,12 @@
+Icm20948Transport.c:57:16:check_reg_access_lp_disable	16	static
+Icm20948Transport.c:88:12:inv_set_bank.part.0	32	static
+Icm20948Transport.c:30:5:inv_icm20948_read_reg	24	static
+Icm20948Transport.c:35:5:inv_icm20948_write_reg	24	static
+Icm20948Transport.c:40:6:inv_icm20948_get_tick_count	16	static
+Icm20948Transport.c:51:6:inv_icm20948_transport_init	16	static
+Icm20948Transport.c:118:5:inv_icm20948_write_mems_reg	56	static
+Icm20948Transport.c:158:5:inv_icm20948_write_single_mems_reg	40	static
+Icm20948Transport.c:188:5:inv_icm20948_read_mems_reg	72	static
+Icm20948Transport.c:239:5:inv_icm20948_read_mems	64	static
+Icm20948Transport.c:315:5:inv_icm20948_write_mems	56	static
+Icm20948Transport.c:378:5:inv_icm20948_write_single_mems_reg_core	40	static

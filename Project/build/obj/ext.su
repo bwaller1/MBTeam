@@ -1,0 +1,7 @@
+ext.c:56:6:extInit	16	static
+ext.c:68:6:extObjectInit	16	static
+ext.c:84:6:extStart	24	static
+ext.c:104:6:extStop	24	static
+ext.c:125:6:extChannelEnable	24	static
+ext.c:147:6:extChannelDisable	24	static
+ext.c:177:6:extSetChannelModeI	32	static

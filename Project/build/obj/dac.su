@@ -1,0 +1,12 @@
+dac.c:56:6:dacInit	16	static
+dac.c:68:6:dacObjectInit	16	static
+dac.c:93:6:dacStart	24	static
+dac.c:118:6:dacStop	24	static
+dac.c:142:6:dacPutChannelX	32	static
+dac.c:194:6:dacStartConversionI	32	static
+dac.c:166:6:dacStartConversion	32	static
+dac.c:224:6:dacStopConversion	24	static
+dac.c:254:6:dacStopConversionI	24	static
+dac.c:295:7:dacConvert	32	static
+dac.c:323:6:dacAcquireBus	24	static
+dac.c:339:6:dacReleaseBus	24	static

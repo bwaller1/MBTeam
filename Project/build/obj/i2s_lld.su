@@ -1,0 +1,6 @@
+i2s_lld.c:119:13:i2s_lld_serve_rx_interrupt	24	static
+i2s_lld.c:188:6:i2s_lld_init	24	static
+i2s_lld.c:278:6:i2s_lld_start	24	static
+i2s_lld.c:368:6:i2s_lld_stop	24	static
+i2s_lld.c:398:6:i2s_lld_start_exchange	24	static
+i2s_lld.c:440:6:i2s_lld_stop_exchange	24	static

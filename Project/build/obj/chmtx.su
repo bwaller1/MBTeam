@@ -1,0 +1,8 @@
+chmtx.c:103:6:chMtxObjectInit	24	static
+chmtx.c:139:6:chMtxLockS	32	static
+chmtx.c:123:6:chMtxLock	24	static
+chmtx.c:282:6:chMtxTryLockS	24	static
+chmtx.c:255:6:chMtxTryLock	24	static
+chmtx.c:323:6:chMtxUnlock	40	static
+chmtx.c:404:6:chMtxUnlockS	32	static
+chmtx.c:479:6:chMtxUnlockAll	40	static

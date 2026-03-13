@@ -1,0 +1,5 @@
+Icm20948SelfTest.c:204:12:inv_check_accelgyro_self_test	40	static
+Icm20948SelfTest.c:322:12:inv_selftest_read_samples	48	static
+Icm20948SelfTest.c:362:12:inv_do_test_accelgyro	40	static
+Icm20948SelfTest.c:411:5:inv_icm20948_run_selftest	88	static
+Icm20948SelfTest.c:466:6:inv_icm20948_set_offset	48	static

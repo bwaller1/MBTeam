@@ -1,0 +1,6 @@
+e_I2C_protocol.c:36:6:e_i2cp_init	16	static
+e_I2C_protocol.c:41:6:e_i2cp_deinit	16	static
+e_I2C_protocol.c:49:6:e_i2cp_enable	16	static
+e_I2C_protocol.c:57:6:e_i2cp_disable	16	static
+e_I2C_protocol.c:67:6:e_i2cp_read	16	static
+e_I2C_protocol.c:80:6:e_i2cp_write	16	static

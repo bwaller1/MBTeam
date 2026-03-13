@@ -1,0 +1,8 @@
+e_motors.c:67:6:e_init_motors	16	static
+e_motors.c:81:6:e_set_speed_left	16	static
+e_motors.c:95:6:e_set_speed_right	16	static
+e_motors.c:107:6:e_set_speed	24	static
+e_motors.c:121:5:e_get_steps_left	16	static
+e_motors.c:129:6:e_set_steps_left	16	static
+e_motors.c:139:5:e_get_steps_right	16	static
+e_motors.c:147:6:e_set_steps_right	16	static

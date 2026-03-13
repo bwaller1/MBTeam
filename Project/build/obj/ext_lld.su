@@ -1,0 +1,5 @@
+ext_lld.c:65:6:ext_lld_init	16	static
+ext_lld.c:99:6:ext_lld_stop	16	static
+ext_lld.c:120:6:ext_lld_channel_enable	32	static
+ext_lld.c:78:6:ext_lld_start	32	static
+ext_lld.c:193:6:ext_lld_channel_disable	16	static

@@ -1,0 +1,4 @@
+chdynamic.c:68:11:chThdAddRef	24	static
+chdynamic.c:91:6:chThdRelease	24	static
+chdynamic.c:152:11:chThdCreateFromHeap	48	static
+chdynamic.c:204:11:chThdCreateFromMemoryPool	48	static

@@ -1,0 +1,3 @@
+chvt.c:61:6:_vt_init	16	static
+chvt.c:95:6:chVTDoSetI	32	static
+chvt.c:177:6:chVTDoResetI	24	static

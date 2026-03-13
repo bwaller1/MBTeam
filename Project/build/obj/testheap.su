@@ -1,0 +1,2 @@
+testheap.c:69:13:heap1_execute	40	static
+testheap.c:64:13:heap1_setup	16	static

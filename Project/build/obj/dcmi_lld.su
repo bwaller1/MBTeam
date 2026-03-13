@@ -1,0 +1,9 @@
+dcmi_lld.c:252:7:dcmi_lld_stop_stream.part.0	24	static
+dcmi_lld.c:63:13:dcmi_lld_serve_dma_rx_interrupt	24	static
+dcmi_lld.c:94:1:Vector178	32	static
+dcmi_lld.c:120:6:dcmi_lld_init	24	static
+dcmi_lld.c:149:6:dcmi_lld_prepare	32	static
+dcmi_lld.c:195:6:dcmi_lld_unprepare	24	static
+dcmi_lld.c:217:6:dcmi_lld_start_oneshot	16	static
+dcmi_lld.c:232:6:dcmi_lld_start_stream	16	static
+dcmi_lld.c:252:7:dcmi_lld_stop_stream	16	static

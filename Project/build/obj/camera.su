@@ -1,0 +1,14 @@
+camera.c:27:6:cam_start	24	static
+camera.c:72:8:cam_config	24	static
+camera.c:96:10:cam_get_image_size	16	static
+camera.c:108:10:cam_get_mem_required	16	static
+camera.c:126:8:cam_advanced_config	32	static
+camera.c:152:8:cam_set_brightness	16	static
+camera.c:173:8:cam_set_contrast	16	static
+camera.c:185:8:cam_set_mirror	16	static
+camera.c:197:8:cam_set_awb	16	static
+camera.c:209:8:cam_set_rgb_gain	24	static
+camera.c:221:8:cam_set_ae	16	static
+camera.c:233:8:cam_set_exposure	16	static
+camera.c:245:10:cam_get_id	16	static
+camera.c:257:10:cam_get_last_image_ptr	32	static

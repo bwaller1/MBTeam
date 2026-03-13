@@ -1,0 +1,16 @@
+ext_lld_isr.c:56:1:Vector58	16	static
+ext_lld_isr.c:71:1:Vector5C	16	static
+ext_lld_isr.c:86:1:Vector60	16	static
+ext_lld_isr.c:101:1:Vector64	16	static
+ext_lld_isr.c:116:1:Vector68	16	static
+ext_lld_isr.c:131:1:Vector9C	24	static
+ext_lld_isr.c:157:1:VectorE0	24	static
+ext_lld_isr.c:186:1:Vector44	16	static
+ext_lld_isr.c:201:1:VectorE4	16	static
+ext_lld_isr.c:216:1:VectorE8	16	static
+ext_lld_isr.c:232:1:Vector138	16	static
+ext_lld_isr.c:249:1:Vector170	16	static
+ext_lld_isr.c:266:1:Vector48	16	static
+ext_lld_isr.c:282:1:Vector4C	16	static
+ext_lld_isr.c:301:6:ext_lld_exti_irq_enable	16	static
+ext_lld_isr.c:330:6:ext_lld_exti_irq_disable	16	static

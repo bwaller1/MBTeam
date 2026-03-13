@@ -1,0 +1,6 @@
+ircomSend.c:71:6:ircomSendCalcSending	40	static
+ircomSend.c:121:5:ircomSendDone	16	static
+ircomSend.c:126:5:ircomIsSending	16	static
+ircomSend.c:193:6:ircomSendNextBit	24	static
+ircomSend.c:35:6:ircomSend	32	static
+ircomSend.c:137:6:ircomSendMain	24	static

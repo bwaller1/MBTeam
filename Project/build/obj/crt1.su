@@ -1,0 +1,3 @@
+crt1.c:41:6:__early_init	16	static
+crt1.c:55:6:__late_init	16	static
+crt1.c:68:6:__default_exit	8	static

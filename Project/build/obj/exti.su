@@ -1,0 +1,4 @@
+exti.c:13:13:gpio_exti_callback	16	static
+exti.c:61:6:exti_start	16	static
+exti.c:66:6:exti_disable_ir_remote	16	static
+exti.c:70:6:exti_enable_ir_remote	16	static

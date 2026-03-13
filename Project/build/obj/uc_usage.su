@@ -1,0 +1,2 @@
+chprintf.h:69:19:chprintf	20	static
+uc_usage.c:13:6:printUcUsage	56	static

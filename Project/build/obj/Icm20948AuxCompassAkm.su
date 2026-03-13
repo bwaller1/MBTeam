@@ -1,0 +1,11 @@
+Icm20948AuxCompassAkm.c:138:6:inv_icm20948_register_aux_compass	24	static
+Icm20948AuxCompassAkm.c:308:5:inv_icm20948_check_akm_self_test	64	static
+Icm20948AuxCompassAkm.c:478:5:inv_icm20948_write_akm_scale	24	static
+Icm20948AuxCompassAkm.c:502:5:inv_icm20948_read_akm_scale	16	static
+Icm20948AuxCompassAkm.c:529:5:inv_icm20948_suspend_akm	24	static
+Icm20948AuxCompassAkm.c:188:5:inv_icm20948_setup_compass_akm	40	static
+Icm20948AuxCompassAkm.c:551:5:inv_icm20948_resume_akm	32	static
+Icm20948AuxCompassAkm.c:644:6:inv_icm20948_compass_getstate	16	static
+Icm20948AuxCompassAkm.c:649:5:inv_icm20948_compass_isconnected	16	static
+Icm20948AuxCompassAkm.c:665:5:inv_icm20948_compass_dmp_cal	152	static
+Icm20948AuxCompassAkm.c:750:5:inv_icm20948_apply_raw_compass_matrix	40	static

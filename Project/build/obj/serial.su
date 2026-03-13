@@ -1,0 +1,14 @@
+serial.c:87:15:readt	24	static
+serial.c:56:15:read	16	static
+serial.c:82:15:writet	24	static
+serial.c:50:15:write	16	static
+serial.c:77:14:gett	16	static
+serial.c:67:14:get	16	static
+serial.c:72:14:putt	16	static
+serial.c:62:14:put	16	static
+serial.c:108:6:sdInit	16	static
+serial.c:128:6:sdObjectInit	40	static
+serial.c:147:6:sdStart	24	static
+serial.c:168:6:sdStop	24	static
+serial.c:199:6:sdIncomingDataI	24	static
+serial.c:225:7:sdRequestDataI	24	static

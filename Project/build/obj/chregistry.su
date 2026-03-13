@@ -1,0 +1,2 @@
+chregistry.c:131:11:chRegFirstThread	24	static
+chregistry.c:155:11:chRegNextThread	32	static

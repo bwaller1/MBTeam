@@ -1,0 +1,4 @@
+testsys.c:52:13:vtcb	24	static
+testsys.c:114:13:sys2_execute	24	static
+testsys.c:68:13:sys1_execute	40	static
+testsys.c:137:13:sys3_execute	24	static

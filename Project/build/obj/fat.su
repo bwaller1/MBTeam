@@ -1,0 +1,8 @@
+chprintf.h:69:19:chprintf	20	static
+fat.c:38:7:fresult_str	16	static
+fat.c:93:6:mountSDCard	24	static
+fat.c:113:6:unmountSDCard	24	static
+fat.c:133:6:isSDCardMounted	16	static
+fat.c:140:9:scan_files	128	static
+fat.c:234:6:getSDCardClusterSize	16	static
+fat.c:240:6:fverbose_error	16	static

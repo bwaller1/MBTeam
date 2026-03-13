@@ -1,0 +1,7 @@
+ircomTools.c:29:7:ircomEstimateDistanceNew	16	static
+ircomTools.c:45:7:ircomEstimateDistance	16	static
+ircomTools.c:66:7:ircomEstimateDirection	16	static
+ircomTools.c:72:6:ircomInt2Bin	16	static
+ircomTools.c:83:10:ircomBin2Int	16	static
+ircomTools.c:97:10:ircomGetTime	16	static
+ircomTools.c:102:6:ircomResetTime	16	static

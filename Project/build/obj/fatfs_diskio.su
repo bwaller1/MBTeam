@@ -1,0 +1,6 @@
+fatfs_diskio.c:39:9:disk_initialize	24	static
+fatfs_diskio.c:74:9:disk_status	16	static
+fatfs_diskio.c:109:9:disk_read	24	static
+fatfs_diskio.c:150:9:disk_write	24	static
+fatfs_diskio.c:194:9:disk_ioctl	16	static
+fatfs_diskio.c:245:7:get_fattime	16	static

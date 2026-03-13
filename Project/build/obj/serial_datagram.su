@@ -1,0 +1,5 @@
+serial_datagram.c:20:6:serial_datagram_send_chunk	48	static
+serial_datagram.c:44:6:serial_datagram_send_end	48	static
+serial_datagram.c:66:6:serial_datagram_send	40	static
+serial_datagram.c:81:6:serial_datagram_rcv_handler_init	24	static
+serial_datagram.c:91:5:serial_datagram_receive	48	static

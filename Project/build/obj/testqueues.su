@@ -1,0 +1,8 @@
+testqueues.c:57:13:notify	16	static
+testqueues.c:83:8:thread1	16	static
+chsys.h:358:20:chSysUnlock	16	static
+testqueues.c:78:13:queues1_setup	24	static
+testqueues.c:169:8:thread2	16	static
+testqueues.c:164:13:queues2_setup	24	static
+testqueues.c:89:13:queues1_execute	48	static
+testqueues.c:175:13:queues2_execute	56	static

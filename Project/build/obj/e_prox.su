@@ -1,0 +1,4 @@
+e_prox.c:4:6:e_calibrate_ir	16	static
+e_prox.c:9:5:e_get_prox	16	static
+e_prox.c:18:5:e_get_calibrated_prox	16	static
+e_prox.c:27:5:e_get_ambient_light	16	static

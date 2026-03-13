@@ -1,0 +1,7 @@
+play_melody.c:869:6:waitMelodyHasFinished.part.0	16	static
+play_melody.c:774:6:playNote	24	static
+play_melody.c:784:8:PlayMelodyThd	48	static
+play_melody.c:823:6:playMelodyStart	24	static
+play_melody.c:829:6:playMelody	32	static
+play_melody.c:865:6:stopCurrentMelody	16	static
+play_melody.c:869:6:waitMelodyHasFinished	16	static

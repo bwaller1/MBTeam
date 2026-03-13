@@ -1,0 +1,7 @@
+battery_level.c:54:13:adc_cb	24	static
+battery_level.c:74:8:battery_thd	176	static
+battery_level.c:120:6:battery_level_start	24	static
+battery_level.c:127:10:get_battery_raw	16	static
+battery_level.c:131:7:get_battery_voltage	16	static
+battery_level.c:135:7:get_battery_percentage	16	static
+battery_level.c:139:6:battery_check	24	static

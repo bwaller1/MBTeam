@@ -1,0 +1,10 @@
+gpt_lld.c:146:13:gpt_lld_serve_interrupt	16	static
+gpt_lld.c:264:1:Vector118	16	static
+gpt_lld.c:340:1:VectorA8	16	static
+gpt_lld.c:378:1:VectorF4	16	static
+gpt_lld.c:397:6:gpt_lld_init	16	static
+gpt_lld.c:479:6:gpt_lld_start	24	static
+gpt_lld.c:619:6:gpt_lld_stop	16	static
+gpt_lld.c:709:6:gpt_lld_start_timer	16	static
+gpt_lld.c:731:6:gpt_lld_stop_timer	16	static
+gpt_lld.c:751:6:gpt_lld_polled_delay	16	static

@@ -1,0 +1,9 @@
+play_sound_file.c:56:13:end_cb	24	static
+play_sound_file.c:282:6:waitSoundFileHasFinished.part.1	16	static
+play_sound_file.c:104:9:playWAVFile	600	static
+play_sound_file.c:215:8:PlaySoundFileThd	40	static
+play_sound_file.c:243:6:playSoundFileStart	24	static
+play_sound_file.c:249:6:playSoundFile	32	static
+play_sound_file.c:278:6:stopCurrentSoundFile	16	static
+play_sound_file.c:282:6:waitSoundFileHasFinished	16	static
+play_sound_file.c:292:6:setSoundFileVolume	16	static

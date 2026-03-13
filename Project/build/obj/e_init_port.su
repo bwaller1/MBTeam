@@ -1,0 +1,2 @@
+e_init_port.c:39:6:e_init_port	16	static
+e_init_port.c:43:15:isEpuckVersion1_3	16	static

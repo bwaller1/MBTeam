@@ -1,0 +1,9 @@
+i2c.c:59:6:i2cInit	16	static
+i2c.c:71:6:i2cObjectInit	16	static
+i2c.c:93:6:i2cStart	24	static
+i2c.c:113:6:i2cStop	24	static
+i2c.c:133:12:i2cGetErrors	24	static
+i2c.c:166:7:i2cMasterTransmitTimeout	64	static
+i2c.c:217:7:i2cMasterReceiveTimeout	48	static
+i2c.c:257:6:i2cAcquireBus	24	static
+i2c.c:273:6:i2cReleaseBus	24	static

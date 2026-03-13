@@ -1,0 +1,8 @@
+e_agenda.c:48:6:e_start_agendas_processing	16	static
+e_agenda.c:67:6:e_end_agendas_processing	16	static
+e_agenda.c:83:5:e_activate_agenda	16	static
+e_agenda.c:118:5:e_destroy_agenda	16	static
+e_agenda.c:156:5:e_set_agenda_cycle	16	static
+e_agenda.c:188:5:e_reset_agenda	16	static
+e_agenda.c:215:5:e_pause_agenda	16	static
+e_agenda.c:243:5:e_restart_agenda	16	static

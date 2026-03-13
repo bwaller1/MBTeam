@@ -1,0 +1,5 @@
+vm-buffer.c:62:13:buffer_add_string	32	static
+vm-buffer.c:72:6:AsebaSendMessage	32	static
+vm-buffer.c:98:6:AsebaSendVariables	32	static
+vm-buffer.c:131:6:AsebaSendDescription	48	static
+vm-buffer.c:223:6:AsebaProcessIncomingEvents	32	static

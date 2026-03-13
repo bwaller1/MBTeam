@@ -1,0 +1,5 @@
+aseba_bridge.c:82:13:led_thread	16	static
+aseba_bridge.c:57:13:aseba_bridge_can_to_uart	552	static
+aseba_bridge.c:36:13:aseba_bridge_uart_to_can	552	static
+aseba_bridge.c:20:6:aseba_bridge	32	static
+aseba_bridge.c:93:6:aseba_is_bridge	16	static

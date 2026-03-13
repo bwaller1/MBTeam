@@ -1,0 +1,11 @@
+adc.c:56:6:adcInit	16	static
+adc.c:68:6:adcObjectInit	16	static
+adc.c:95:6:adcStart	24	static
+adc.c:115:6:adcStop	24	static
+adc.c:171:6:adcStartConversionI	32	static
+adc.c:143:6:adcStartConversion	32	static
+adc.c:201:6:adcStopConversion	24	static
+adc.c:227:6:adcStopConversionI	24	static
+adc.c:268:7:adcConvert	32	static
+adc.c:295:6:adcAcquireBus	24	static
+adc.c:311:6:adcReleaseBus	24	static

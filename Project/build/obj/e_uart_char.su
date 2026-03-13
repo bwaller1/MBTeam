@@ -1,0 +1,10 @@
+e_uart_char.c:5:6:e_init_uart1	16	static
+e_uart_char.c:11:6:e_ischar_uart1	16	static
+e_uart_char.c:16:6:e_getchar_uart1	16	static
+e_uart_char.c:29:6:e_send_uart1_char	16	static
+e_uart_char.c:41:6:e_uart1_sending	16	static
+e_uart_char.c:46:6:e_init_uart2	16	static
+e_uart_char.c:53:6:e_ischar_uart2	16	static
+e_uart_char.c:58:6:e_getchar_uart2	16	static
+e_uart_char.c:69:6:e_send_uart2_char	24	static
+e_uart_char.c:79:6:e_uart2_sending	16	static

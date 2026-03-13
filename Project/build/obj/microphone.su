@@ -1,0 +1,8 @@
+microphone.c:33:13:handlePCMdata	48	static
+microphone.c:13:9:mic_get_last	16	static
+microphone.c:22:10:mic_get_volume	16	static
+microphone.c:82:6:mic_start	24	static
+microphone.c:146:10:mic_get_buffer_ptr	16	static
+microphone.c:150:6:mic_buffer_is_ready	16	static
+microphone.c:154:6:mic_buffer_ready_reset	16	static
+microphone.c:158:10:mic_buffer_get_size	16	static

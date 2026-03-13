@@ -1,0 +1,9 @@
+VL53L0X.c:76:15:VL53L0X_init	32	static
+VL53L0X.c:122:15:VL53L0X_configAccuracy	24	static
+VL53L0X.c:26:8:VL53L0XThd	40	static
+VL53L0X.c:220:15:VL53L0X_startMeasure	24	static
+VL53L0X.c:233:15:VL53L0X_getLastMeasure	16	static
+VL53L0X.c:238:15:VL53L0X_stopMeasure	16	static
+VL53L0X.c:242:6:VL53L0X_start	32	static
+VL53L0X.c:257:6:VL53L0X_stop	24	static
+VL53L0X.c:267:10:VL53L0X_get_dist_mm	16	static

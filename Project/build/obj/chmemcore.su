@@ -1,0 +1,4 @@
+chmemcore.c:78:6:_core_init	24	static
+chmemcore.c:109:7:chCoreAlloc	24	static
+chmemcore.c:131:7:chCoreAllocI	24	static
+chmemcore.c:155:8:chCoreGetStatusX	16	static

@@ -1,0 +1,2 @@
+chprintf.c:121:5:chvprintf	120	static
+chprintf.c:307:5:chsnprintf	56	static

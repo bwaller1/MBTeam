@@ -1,0 +1,7 @@
+ir_remote.c:247:8:remote_motion_thd	40	static
+ir_remote.c:126:13:RC5_decodeEvent	24	static
+ir_remote.c:326:8:remote_cmd_recv_thd	184	static
+ir_remote.c:367:6:ir_remote_start	32	static
+ir_remote.c:379:9:ir_remote_get_toggle	16	static
+ir_remote.c:383:9:ir_remote_get_address	16	static
+ir_remote.c:387:9:ir_remote_get_data	16	static

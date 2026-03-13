@@ -1,0 +1,11 @@
+chschd.c:65:6:_scheduler_init	16	static
+chschd.c:218:11:chSchReadyI	24	static
+chschd.c:275:13:wakeup	24	static
+chschd.c:250:6:chSchGoSleepS	32	static
+chschd.c:330:7:chSchGoSleepTimeoutS	48	static
+chschd.c:367:6:chSchWakeupS	32	static
+chschd.c:424:6:chSchIsPreemptionRequired	16	static
+chschd.c:451:6:chSchDoRescheduleBehind	24	static
+chschd.c:479:6:chSchDoRescheduleAhead	24	static
+chschd.c:402:6:chSchRescheduleS	16	static
+chschd.c:516:6:chSchDoReschedule	16	static

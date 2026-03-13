@@ -1,0 +1,6 @@
+ov2640.c:367:8:ov2640_set_bank	16	static
+ov2640.c:381:8:ov2640_read_id	24	static
+ov2640.c:406:8:ov2640_set_qqvga	24	static
+ov2640.c:428:6:ov2640_start	16	static
+ov2640.c:441:10:ov2640_get_image_size	16	static
+ov2640.c:449:9:ov2640_is_connected	24	static

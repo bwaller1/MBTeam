@@ -1,0 +1,12 @@
+ircomReceive.c:150:8:ircomReceiveGetMaxSensor	32	static
+ircomReceive.c:186:9:ircomReceiveDemodulate	40	static
+ircomReceive.c:24:6:ircomReceiveListen.part.0	32	static
+ircomReceive.c:24:6:ircomReceiveListen	16	static
+ircomReceive.c:271:9:ircomReceiveCheckCRC	24	static
+ircomReceive.c:291:6:ircomListen	24	static
+ircomReceive.c:83:6:ircomReceiveWord	24	static
+ircomReceive.c:12:6:ircomReceiveMain	16	static
+ircomReceive.c:310:5:ircomReceiveDone	16	static
+ircomReceive.c:314:5:ircomIsReceiving	16	static
+ircomReceive.c:322:5:ircomIsListening	16	static
+ircomReceive.c:329:6:ircomStopListening	24	static

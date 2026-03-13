@@ -1,0 +1,4 @@
+sdio.c:6:6:sdio_start	16	static
+sdio.c:15:9:sdio_is_present	16	static
+sdio.c:19:9:sdio_connect	24	static
+sdio.c:34:9:sdio_disconnect	24	static

@@ -1,0 +1,3 @@
+ircomMessages.c:26:6:ircomFlushMessages	16	static
+ircomMessages.c:33:6:ircomPushMessage	24	static
+ircomMessages.c:54:6:ircomPopMessage	16	static

@@ -1,0 +1,11 @@
+Icm20948AuxTransport.c:19:6:inv_icm20948_init_secondary	24	static
+Icm20948AuxTransport.c:63:5:inv_icm20948_read_secondary	40	static
+Icm20948AuxTransport.c:80:5:inv_icm20948_execute_read_secondary	48	static
+Icm20948AuxTransport.c:111:5:inv_icm20948_write_secondary	40	static
+Icm20948AuxTransport.c:131:5:inv_icm20948_execute_write_secondary	40	static
+Icm20948AuxTransport.c:148:6:inv_icm20948_secondary_saveI2cOdr	16	static
+Icm20948AuxTransport.c:153:6:inv_icm20948_secondary_restoreI2cOdr	16	static
+Icm20948AuxTransport.c:158:5:inv_icm20948_secondary_stop_channel	16	static
+Icm20948AuxTransport.c:163:5:inv_icm20948_secondary_enable_i2c	16	static
+Icm20948AuxTransport.c:169:5:inv_icm20948_secondary_disable_i2c	16	static
+Icm20948AuxTransport.c:176:5:inv_icm20948_secondary_set_odr	24	static

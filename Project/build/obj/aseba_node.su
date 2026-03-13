@@ -1,0 +1,13 @@
+aseba_node.c:42:8:aseba_vm_thd	32	static
+aseba_node.c:88:6:aseba_vm_init	24	static
+aseba_node.c:111:6:aseba_declare_parameters	24	static
+aseba_node.c:118:6:aseba_vm_start	24	static
+aseba_node.c:124:6:AsebaIdle	16	static
+aseba_node.c:129:6:AsebaPutVmToSleep	16	static
+aseba_node.c:135:6:AsebaResetIntoBootloader	8	static
+aseba_node.c:141:6:AsebaNativeFunction	16	static
+aseba_node.c:150:48:AsebaGetNativeFunctionsDescriptions	16	static
+aseba_node.c:157:27:AsebaGetVMDescription	16	static
+aseba_node.c:163:36:AsebaGetLocalEventsDescriptions	16	static
+aseba_node.c:170:8:AsebaShouldDropPacket	24	static
+aseba_node.c:180:6:AsebaWriteBytecode	24	static

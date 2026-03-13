@@ -1,0 +1,10 @@
+proximity.c:275:13:pwm_reset_cb	16	static
+proximity.c:318:13:pwm_ch1_cb	24	static
+proximity.c:174:8:proximity_thd	176	static
+proximity.c:80:13:adc_cb	24	static
+proximity.c:332:6:proximity_start	40	static
+proximity.c:383:6:proximity_stop	24	static
+proximity.c:400:6:calibrate_ir	24	static
+proximity.c:408:5:get_prox	16	static
+proximity.c:416:5:get_calibrated_prox	16	static
+proximity.c:430:5:get_ambient_light	16	static

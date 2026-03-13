@@ -1,0 +1,4 @@
+Message.c:32:6:inv_msg_printer_default	16	static
+Message.c:37:6:inv_msg_setup	16	static
+Message.c:47:6:inv_msg	20	static
+Message.c:57:5:inv_msg_get_level	16	static

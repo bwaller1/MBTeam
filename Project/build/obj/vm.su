@@ -1,0 +1,16 @@
+vm.c:90:15:AsebaVMDoBinaryOperation	24	static
+vm.c:44:6:AsebaVMInit	16	static
+vm.c:55:8:AsebaVMGetEventAddress	24	static
+vm.c:68:8:AsebaVMSetupEvent	32	static
+vm.c:169:6:AsebaVMStep	40	static
+vm.c:534:6:AsebaVMEmitNodeSpecificError	48	dynamic
+vm.c:560:8:AsebaVMCheckBreakpoint	24	static
+vm.c:577:6:AsebaDebugBareRun	24	static
+vm.c:608:6:AsebaDebugBreakpointRun	32	static
+vm.c:651:8:AsebaVMRun	24	static
+vm.c:672:7:AsebaVMSetBreakpoint	16	static
+vm.c:689:8:AsebaVMClearBreakpoint	24	static
+vm.c:708:6:AsebaVMClearBreakpoints	16	static
+vm.c:714:6:AsebaVMSendExecutionStateChanged	24	static
+vm.c:734:6:AsebaVMDebugMessage	40	static
+vm.c:883:8:AsebaVMShouldDropPacket	24	static

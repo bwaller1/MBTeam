@@ -1,0 +1,13 @@
+chdebug.c:114:6:_dbg_check_disable	16	static
+chdebug.c:126:6:_dbg_check_suspend	16	static
+chdebug.c:138:6:_dbg_check_enable	16	static
+chdebug.c:150:6:_dbg_check_lock	24	static
+chdebug.c:163:6:_dbg_check_unlock	24	static
+chdebug.c:176:6:_dbg_check_lock_from_isr	24	static
+chdebug.c:189:6:_dbg_check_unlock_from_isr	24	static
+chdebug.c:202:6:_dbg_check_enter_isr	24	static
+chdebug.c:217:6:_dbg_check_leave_isr	24	static
+chdebug.c:235:6:chDbgCheckClassI	16	static
+chdebug.c:250:6:chDbgCheckClassS	16	static
+chdebug.c:264:6:_dbg_trace_init	16	static
+chdebug.c:277:6:_dbg_trace	16	static

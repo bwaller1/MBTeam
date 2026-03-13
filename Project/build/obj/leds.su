@@ -1,0 +1,7 @@
+leds.c:8:6:set_led	24	static
+leds.c:45:6:set_rgb_led	32	static
+leds.c:54:6:toggle_rgb_led	32	static
+leds.c:71:6:set_body_led	16	static
+leds.c:85:6:set_front_led	16	static
+leds.c:93:6:clear_leds	32	static
+leds.c:101:6:get_all_rgb_state	24	static

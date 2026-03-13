@@ -1,0 +1,2 @@
+chcore_v7m.c:62:6:SVC_Handler	16	static
+chcore_v7m.c:122:6:_port_irq_epilogue	24	static

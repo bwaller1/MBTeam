@@ -1,0 +1,3 @@
+chmsg.c:87:7:chMsgSend	32	static
+chmsg.c:120:11:chMsgWait	24	static
+chmsg.c:144:6:chMsgRelease	24	static

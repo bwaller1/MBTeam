@@ -1,0 +1,2 @@
+pal_lld.c:92:6:_pal_lld_init	24	static
+pal_lld.c:155:6:_pal_lld_setgroupmode	48	static

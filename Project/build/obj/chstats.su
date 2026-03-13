@@ -1,0 +1,7 @@
+chstats.c:62:6:_stats_init	24	static
+chstats.c:73:6:_stats_increase_irq	16	static
+chstats.c:84:6:_stats_ctxswc	24	static
+chstats.c:93:6:_stats_start_measure_crit_thd	16	static
+chstats.c:101:6:_stats_stop_measure_crit_thd	16	static
+chstats.c:109:6:_stats_start_measure_crit_isr	16	static
+chstats.c:117:6:_stats_stop_measure_crit_isr	16	static

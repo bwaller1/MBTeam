@@ -1,0 +1,5 @@
+memstreams.c:66:14:put	24	static
+memstreams.c:76:14:get	16	static
+memstreams.c:56:15:reads	32	static
+memstreams.c:46:15:writes	32	static
+memstreams.c:103:6:msObjectInit	24	static

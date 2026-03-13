@@ -1,0 +1,8 @@
+newlib_syscalls.c:15:5:_read_r	24	static
+newlib_syscalls.c:34:5:_lseek_r	16	static
+newlib_syscalls.c:44:5:_write_r	24	static
+newlib_syscalls.c:59:5:_close_r	16	static
+newlib_syscalls.c:67:9:_sbrk_r	24	static
+newlib_syscalls.c:87:5:_fstat_r	16	static
+newlib_syscalls.c:97:5:_isatty_r	16	static
+newlib_syscalls.c:106:6:_fini	16	static

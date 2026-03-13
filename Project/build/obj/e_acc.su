@@ -1,0 +1,12 @@
+e_acc.c:17:5:e_get_acc	24	static
+e_acc.c:34:5:e_get_acc_filtered	16	static
+e_acc.c:52:6:e_acc_calibr	16	static
+e_acc.c:57:16:e_read_acc_spheric	72	static
+e_acc.c:76:7:e_read_inclination	40	static
+e_acc.c:88:7:e_read_orientation	40	static
+e_acc.c:105:7:e_read_acc	32	static
+e_acc.c:117:12:e_read_acc_xyz	32	static
+e_acc.c:126:5:e_read_acc_x	16	static
+e_acc.c:131:5:e_read_acc_y	16	static
+e_acc.c:136:5:e_read_acc_z	16	static
+e_acc.c:141:6:e_display_angle	32	static

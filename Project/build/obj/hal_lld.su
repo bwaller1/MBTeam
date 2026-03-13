@@ -1,0 +1,2 @@
+hal_lld.c:114:6:hal_lld_init	24	static
+hal_lld.c:146:6:stm32_clock_init	16	static
