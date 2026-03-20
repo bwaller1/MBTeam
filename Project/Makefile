@@ -7,6 +7,8 @@ PROJECT = Project_template
 
 #Define path to the e-puck2_main-processor folder
 GLOBAL_PATH = ../e-puck2_main-processor
+CFLAGS += -fno-stack-protector
+USE_OPT += -fno-stack-protector
 
 #Source files to include
 CSRC += ./main.c \

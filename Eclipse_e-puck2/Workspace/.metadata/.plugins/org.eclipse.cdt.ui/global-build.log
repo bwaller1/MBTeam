@@ -1,12 +1,5 @@
-14:53:44 **** Build of configuration Default for project Project ****
+14:53:08 **** Incremental Build of configuration Default for project Project ****
 make all 
-arm-none-eabi-ar rcs libssp.a
-arm-none-eabi-ar rcs libssp_nonshared.a
-Compiler Options
-arm-none-eabi-gcc -c -mcpu=cortex-m4 -O2 -ggdb -fomit-frame-pointer -falign-functions=16 -fno-strict-aliasing -fstack-usage -fstack-protector-all -L . -ffunction-sections -fdata-sections -fno-common -mfloat-abi=hard -mfpu=fpv4-sp-d16 -fsingle-precision-constant -Wall -Wextra -Wundef -Wstrict-prototypes -Wno-implicit-fallthrough -Wa,-alms=build/lst/ -DCORTEX_USE_FPU=TRUE -DSTDOUT_SD=SDU1 -DSTDIN_SD=SDU1 -DARM_MATH_CM4 -D__FPU_PRESENT -DTHUMB_PRESENT -mno-thumb-interwork -DTHUMB_NO_INTERWORKING -MD -MP -MF .dep/build.d -I. -I../e-puck2_main-processor/ChibiOS_ext/os/hal/include -I../e-puck2_main-processor/ChibiOS_ext/os/hal/ports/STM32/STM32F4xx -I../e-puck2_main-processor/src/epuck1x -I../e-puck2_main-processor/src/ -I../e-puck2_main-processor/ChibiOS//os/common/ports/ARMCMx/devices/STM32F4xx -I../e-puck2_main-processor/ChibiOS//os/ext/CMSIS/include -I../e-puck2_main-processor/ChibiOS//os/ext/CMSIS/ST -I../e-puck2_main-processor/ChibiOS//os/rt/include -I../e-puck2_main-processor/ChibiOS//os/rt/ports/ARMCMx -I../e-puck2_main-processor/ChibiOS//os/rt/ports/ARMCMx/compilers/GCC -I../e-puck2_main-processor/ChibiOS//os/hal/osal/rt -I../e-puck2_main-processor/ChibiOS//os/hal/include -I../e-puck2_main-processor/ChibiOS//os/hal/ports/common/ARMCMx -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/STM32F4xx -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/DACv1 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/GPIOv2 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/I2Cv1 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/OTGv1 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/RTCv2 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/SPIv1 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/TIMv1 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/USARTv1 -I../e-puck2_main-processor/ChibiOS//os/hal/ports/STM32/LLD/FSMCv1 -I../e-puck2_main-processor/ChibiOS_ext//os/hal/boards/epuck2 -I../e-puck2_main-processor/ChibiOS//test/rt -I../e-puck2_main-processor/ChibiOS//os/various -I../e-puck2_main-processor/ChibiOS//os/hal/lib/streams -I../e-puck2_main-processor/aseba -I../e-puck2_main-processor/ChibiOS_ext//ext/fatfs/src -I../e-puck2_main-processor/src main.c -o main.o
-
-[1;34mCompiling crt0_v7m.s[0m
-[1;34mCompiling chcoreasm_v7m.s[0m
 [1;34mCompiling main.c[0m
 [1;34mCompiling spi3_slave_lld.c[0m
 [1;34mCompiling dcmi_lld.c[0m
@@ -256,7 +249,10 @@ In file included from ../e-puck2_main-processor/src/sensors/icm20948/SensorICM20
 [1;34mCreating build/Project_template.dmp[0m
 
    text	   data	    bss	    dec	    hex	filename
-  47908	   2948	   7260	  58116	   e304	build/Project_template.elf
+  72436	   3068	  17900	  93404	  16cdc	build/Project_template.elf
 [1;34mCreating build/Project_template.list[0m
 
 [1;34mDone[0m
+14:53:45 **** Incremental Build of configuration Default for project Project ****
+make all 
+make: Nothing to be done for 'all'.
